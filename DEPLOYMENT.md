@@ -29,7 +29,9 @@ Create or review the GitHub environment named **`production`**:
 2. Open **Environments**.
 3. Create/select `production`.
 4. Enable required reviewers and select the authorized reviewer(s).
-5. If available, enable **Prevent self-review**.\n6. Restrict deployments to the `main` branch (or the exact approved production branch policy).\n7. Save the protection rule.
+5. If available, enable **Prevent self-review**.
+6. Restrict deployments to the `main` branch (or the exact approved production branch policy).
+7. Save the protection rule.
 
 The YAML reference to `environment: production` does not itself create reviewer protection. Configure this in GitHub before merging the deployment package.
 
