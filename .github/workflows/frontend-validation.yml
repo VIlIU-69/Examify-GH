@@ -1,4 +1,3 @@
-
 name: Examify GH Frontend Validation
 
 on:
@@ -7,16 +6,22 @@ on:
       - main
     paths:
       - 'index.html'
+      - 'wrangler.jsonc'
       - 'scripts/validate_frontend.py'
       - '.github/workflows/frontend-validation.yml'
+      - '.github/workflows/deploy-production.yml'
+      - '.github/workflows/rollback-production.yml'
 
   push:
     branches:
       - main
     paths:
       - 'index.html'
+      - 'wrangler.jsonc'
       - 'scripts/validate_frontend.py'
       - '.github/workflows/frontend-validation.yml'
+      - '.github/workflows/deploy-production.yml'
+      - '.github/workflows/rollback-production.yml'
 
   workflow_dispatch:
 
@@ -29,7 +34,7 @@ concurrency:
 
 jobs:
   validate-frontend:
-    name: Validate Examify GH frontend
+    name: Validate Examify GH frontend and Cloudflare config
     runs-on: ubuntu-latest
 
     steps:
@@ -48,3 +53,14 @@ jobs:
 
       - name: Run frontend validation
         run: python scripts/validate_frontend.py
+
+      - name: Stage the exact production static asset
+        run: |
+          rm -rf dist
+          mkdir -p dist
+          cp index.html dist/index.html
+          test -s dist/index.html
+
+      - name: Validate Wrangler configuration without deploying
+        run: npx --yes wrangler@4.177.0 deploy --dry-run --config wrangler.jsonc
+
