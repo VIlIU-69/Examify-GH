@@ -1,0 +1,50 @@
+
+name: Examify GH Frontend Validation
+
+on:
+  pull_request:
+    branches:
+      - main
+    paths:
+      - 'index.html'
+      - 'scripts/validate_frontend.py'
+      - '.github/workflows/frontend-validation.yml'
+
+  push:
+    branches:
+      - main
+    paths:
+      - 'index.html'
+      - 'scripts/validate_frontend.py'
+      - '.github/workflows/frontend-validation.yml'
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: frontend-validation-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate-frontend:
+    name: Validate Examify GH frontend
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Run frontend validation
+        run: python scripts/validate_frontend.py
