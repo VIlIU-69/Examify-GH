@@ -773,7 +773,7 @@ $("lg-back").onclick=legalBack;$("lg-p").onclick=()=>{location.hash="#privacy"};
 window.addEventListener("hashchange",()=>{if(!routeHash()&&!$("legal").hidden)legalBack()});
 function showAcc(uid){$("acc").querySelector("p").textContent="Please review and accept the latest Terms and Conditions and Privacy Policy to continue using Examify GH.";sh("acc",true);$("acc-c").checked=false;$("acc-m").textContent="";
  $("acc-ok").onclick=async()=>{if(!$("acc-c").checked){$("acc-m").textContent="Please tick the box to continue.";return}
-  $("acc-ok").disabled=true;const r=await db.from("profiles").update({terms_version:CURRENT_TV,terms_accepted_at:new Date().toISOString()}).eq("id",uid);$("acc-ok").disabled=false;
+  $("acc-ok").disabled=true;const r=await db.rpc("accept_terms",{v:CURRENT_TV});$("acc-ok").disabled=false;
   if(r.error){console.error(r.error);$("acc-m").textContent="We could not save your choice. Please try again.";return}
   me.terms_version=CURRENT_TV;sh("acc",false);if(profileIncomplete(me)){$("profile-reminder").hidden=false;openProfilePrompt()}}}
 boot();
