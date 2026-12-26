@@ -292,7 +292,7 @@ body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 .directory-pagination{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:12px}
 .directory-pagination .row{align-items:center}
 @media(max-width:700px){.directory-scroll-hint{display:block;margin:8px 0}.directory-table-head,.directory-row{gap:10px}}
-</style><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0/dist/umd/supabase.min.js"></script></head>
+.billing-heading{margin:26px 0 12px}.billing-summary{margin-top:18px}.billing-summary h2,.billing-plan h3{margin:0 0 8px}.billing-summary p{margin:6px 0}.billing-plans{grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));align-items:stretch}.billing-plan{display:flex;flex-direction:column;gap:10px}.billing-plan .go{margin-top:auto}.billing-price{font-size:1.8rem;font-weight:750;letter-spacing:-.04em;color:var(--ink)}.billing-plan-note{min-height:2.7em}.admin-billing-launch{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:18px}.admin-billing-launch h2,.admin-billing-launch p{margin:0}.admin-billing-launch p{margin-top:5px}.admin-billing-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:18px}.billing-admin-list{display:grid;gap:10px}.billing-admin-row{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) auto;gap:10px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}.billing-admin-row:last-child{border-bottom:0}.billing-admin-row strong,.billing-admin-row span{min-width:0;overflow-wrap:anywhere}.billing-admin-row small{display:block;color:var(--muted,#6b7280);margin-top:3px}.billing-status{display:inline-flex;justify-self:end;padding:4px 9px;border-radius:999px;background:var(--soft);color:var(--pri);font-size:.78rem;font-weight:650}.billing-status.is-error{color:#a52828;background:#fff0ed}@media(max-width:720px){.admin-billing-launch{align-items:flex-start;flex-direction:column}.admin-billing-grid{grid-template-columns:1fr}.billing-admin-row{grid-template-columns:minmax(0,1fr) auto}.billing-admin-row .billing-detail{grid-column:1/-1;grid-row:2}.billing-status{grid-column:2;grid-row:1}}</style><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0/dist/umd/supabase.min.js"></script></head>
 <body>
 <div id="wel" class="wel">
 <header class="w-top"><div class="w-logo"><div class="logo"><b>E</b><span class="wm">xamify</span><small>GH</small><em>The teacher’s workspace</em></div></div><button class="pill" id="w-in2">Sign in</button></header>
@@ -341,7 +341,7 @@ body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 <p class="cr lk"><a href="#privacy">Privacy Policy</a> · <a href="#terms">Terms and Conditions</a></p><p class="cr">© 2026 Examify GH · Designed and built by STEMRidge Tech</p></div></div></div>
 <div id="legal" class="wel lgv" hidden><header class="w-top"><div class="w-logo"><div class="logo"><b>E</b><span class="wm">xamify</span><small>GH</small><em>The teacher’s workspace</em></div></div><button class="pill" id="lg-back">← Back</button></header><main class="lg-body"><div class="seg" role="group"><button id="lg-p" aria-pressed="true">Privacy Policy</button><button id="lg-t" aria-pressed="false">Terms and Conditions</button></div><div class="lg-card" id="lg-c"></div></main><footer class="w-foot"><div class="flagbar"><i></i><i></i><i></i></div><p class="cr">© 2026 Examify GH · Designed and built by STEMRidge Tech</p></footer></div>
 <div class="shell" id="app" hidden><aside class="side" id="side"><div class="logo"><b>E</b><span class="wm">xamify</span><small>GH</small><em>The teacher’s workspace</em></div>
-<button class="nv" data-go="home"><i data-lucide="layout-dashboard"></i>My workspace</button><button class="nv" data-go="studio"><i data-lucide="sparkles"></i>Exam studio</button><button class="nv" data-go="exams"><i data-lucide="file-text"></i>My exams</button><button class="nv" data-go="admin" id="nva" hidden><i data-lucide="users"></i>Admin</button>
+<button class="nv" data-go="home"><i data-lucide="layout-dashboard"></i>My workspace</button><button class="nv" data-go="studio"><i data-lucide="sparkles"></i>Exam studio</button><button class="nv" data-go="exams"><i data-lucide="file-text"></i>My exams</button><button class="nv" data-go="billing"><i data-lucide="credit-card"></i>Subscription</button><button class="nv" data-go="admin" id="nva" hidden><i data-lucide="users"></i>Admin</button>
 <div class="sn"><i data-lucide="sparkles"></i><b>A little less busywork.</b>A little more time for the moments that make teaching matter.<div style="margin-top:10px;font-size:.72rem;color:#919c96">Made for Ghana. Built for impact.</div></div>
 <p class="cr" style="padding:0 12px;text-align:left"><a href="#privacy" target="_blank" rel="noopener">Privacy</a> · <a href="#terms" target="_blank" rel="noopener">Terms</a></p><button class="nv" id="leave" style="margin-top:10px"><i data-lucide="log-out"></i>Sign out</button><div class="me"><i class="av" id="av">EA</i><div><b id="mn">Educator</b><span id="mr">Teacher</span></div></div></aside>
 <div class="main"><header class="top"><button id="mb" aria-label="Menu"><i data-lucide="menu"></i></button><span>Teacher workspace</span><span>›</span><b id="crumb" style="color:var(--ink)">My workspace</b></header>
@@ -374,6 +374,11 @@ body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 <label class="mut" style="display:block;margin:12px 0 4px">Paper and marking scheme</label><textarea id="xb" rows="8" style="width:100%;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit"></textarea>
 <p class="note" id="xmsg" role="status"></p><button class="go" id="xs">Save paper</button></div>
 <div class="card" id="lib"></div><div class="card paper" id="paper" hidden></div></div></section>
+<section id="v-billing" class="view" hidden><div class="wrap">
+<p class="eye">Your plan</p><h1 class="h1">Subscription<i>.</i></h1><p class="mut">See your access and choose a plan that fits your school term.</p>
+<div class="card billing-summary" id="billing-summary"><h2>Checking your access…</h2><p class="mut">Your subscription details will appear here.</p></div>
+<h2 class="billing-heading">Choose a plan</h2><div class="kp billing-plans" id="billing-plans"></div><p class="note" id="billing-message" role="status" aria-live="polite"></p>
+</div></section>
 <section id="v-admin" class="view" hidden><div class="wrap">
 <div id="admin-overview"><p class="eye">Your platform, at a glance</p><h1 class="h1">Overview<i>.</i></h1><p class="mut">Live figures from signed-up teachers.</p>
 <section class="dk admin-promo" aria-labelledby="admin-promo-title">
@@ -388,7 +393,7 @@ body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
   <b>EXAMIFY</b><small>COMPUTING EXAMS</small><span class="admin-promo-paper-lines"><i></i><i></i><i></i></span>
  </div></div>
 </section>
-<div id="adm"></div></div>
+<div id="adm"></div><div class="card admin-billing-launch"><div><h2>Subscriptions and payments</h2><p class="mut">Review paid access and recent payment activity.</p></div><button class="pill" id="admin-billing-open">Open billing view →</button></div></div>
 <div id="admin-users" hidden><button class="pill" id="admin-back">← Overview</button><p class="eye" style="margin-top:18px">Your platform, at a glance</p><h1 class="h1">Your users<i>.</i></h1><p class="mut">Get to know the educators building better exams with you.</p>
 <div class="card" style="margin-top:18px"><div class="directory-tools"><div><h2>User directory <span class="tag" id="directory-count">0</span></h2><p class="mut">Successful-generation counts are tracked from rollout onward.</p></div><button class="pill" id="directory-export">↓ Export users</button></div>
 <div class="directory-tabs" role="group" aria-label="Filter users by activity"><button class="pill" data-user-filter="all" aria-pressed="true">All users</button><button class="pill" data-user-filter="active" aria-pressed="false">Active</button><button class="pill" data-user-filter="inactive" aria-pressed="false">Inactive</button></div>
@@ -396,6 +401,11 @@ body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 <p class="note directory-error" id="directory-message" role="status" hidden></p>
 <p class="mut directory-scroll-hint">Swipe or scroll horizontally to see all columns.</p><div class="directory-scroll" role="region" aria-label="User directory. Scroll horizontally to view all columns." tabindex="0"><div class="directory-table-head"><span>Name</span><span>Email</span><span>School / Institution</span><span>Country / region</span><span>Status</span><span>Exams</span><span>Last active</span></div><div id="directory-rows"></div></div>
 <p class="mut" id="directory-empty" hidden>No users match this search.</p><div class="directory-pagination"><span class="mut" id="directory-page-label"></span><div class="row"><button class="pill" id="directory-prev" aria-label="Previous page">‹</button><span class="tag" id="directory-page">1</span><button class="pill" id="directory-next" aria-label="Next page">›</button></div></div></div></div>
+<div id="admin-billing" hidden><button class="pill" id="admin-billing-back">← Overview</button>
+<p class="eye" style="margin-top:18px">Account operations</p><h1 class="h1">Subscriptions &amp; payments<i>.</i></h1>
+<p class="mut">Review current access and payment records. Changes to access are handled through verified payment processing.</p>
+<p class="note" id="admin-billing-message" role="status" aria-live="polite">Loading billing records…</p>
+<div class="admin-billing-grid"><section class="card"><h2>Subscriptions</h2><div id="admin-subscription-rows"></div></section><section class="card"><h2>Payments</h2><div id="admin-payment-rows"></div></section></div></div>
 </div></section>
 </div></div>
 <div class="acc" id="acc" hidden><div class="card"><h2 style="margin:0 0 8px">Please review our policies</h2><p class="mut">We have added Terms and Conditions and a Privacy Policy. To keep using Examify GH, please read and accept them.</p><label class="chk"><input type="checkbox" id="acc-c"><span>I agree to the <a href="#terms" target="_blank" rel="noopener">Terms and Conditions</a> and have read the <a href="#privacy" target="_blank" rel="noopener">Privacy Policy</a>.</span></label><div class="note" id="acc-m" role="status" style="color:#b42318"></div><button class="go" id="acc-ok">Accept and continue</button></div></div>
@@ -533,7 +543,7 @@ $("rs").onclick=async()=>{const a=$("np").value,b=$("np2").value,m=$("rmsg");m.s
  $("rs").disabled=false;
  if(r.error){m.textContent=authError(r.error,"reset");return}
  recov=false;history.replaceState(null,"",location.pathname);m.style.color="var(--pri)";m.textContent="Password updated. Signing you in…";setTimeout(boot,900)};
-function go(v){document.querySelectorAll(".view").forEach(e=>e.hidden=e.id!=="v-"+v);document.querySelectorAll(".nv[data-go]").forEach(b=>b.setAttribute("aria-current",b.dataset.go===v?"page":"false"));$("crumb").textContent={home:"My workspace",studio:"Exam studio",exams:"My exams",admin:"Admin"}[v];$("side").classList.remove("open");if(v==="exams")lib();if(v==="studio"&&!$("sw").children.length)sFill();if(v==="admin"){setAdminPage("overview");adm()}window.lucide&&lucide.createIcons()}
+function go(v){document.querySelectorAll(".view").forEach(e=>e.hidden=e.id!=="v-"+v);document.querySelectorAll(".nv[data-go]").forEach(b=>b.setAttribute("aria-current",b.dataset.go===v?"page":"false"));$("crumb").textContent={home:"My workspace",studio:"Exam studio",exams:"My exams",billing:"Subscription",admin:"Admin"}[v];$("side").classList.remove("open");if(v==="exams")lib();if(v==="studio"&&!$("sw").children.length)sFill();if(v==="billing")loadBilling();if(v==="admin"){setAdminPage("overview");adm()}window.lucide&&lucide.createIcons()}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(b)go(b.dataset.go)});
 $("mb").onclick=()=>$("side").classList.toggle("open");
  $("leave").onclick=async()=>{await db.auth.signOut();me=null;lastSeenAt=0;location.reload()};
@@ -542,14 +552,14 @@ async function boot(){if(routeHash())return;let session=null;try{session=(await 
  show("app");$("nva").hidden=me.role!=="admin";$("mr").textContent=me.role==="admin"?"Administrator":"Teacher";refreshProfileDisplay();go("home");
  if(lastSeenTimer===null)lastSeenTimer=setInterval(()=>markLastSeen(false),5*60*1000);lastSeenAt=0;markLastSeen(true);
  if(me.terms_version!==CURRENT_TV){showAcc(session.user.id);return}
- const incomplete=profileIncomplete(me);$("profile-reminder").hidden=!incomplete;if(incomplete)openProfilePrompt()}
-$("admin-explore").onclick=()=>setAdminPage("users");$("admin-back").onclick=()=>setAdminPage("overview");
+ const incomplete=profileIncomplete(me);$("profile-reminder").hidden=!incomplete;if(incomplete)openProfilePrompt();if(new URLSearchParams(location.search).get("payment")==="return")verifySubscriptionReturn()}
+$("admin-explore").onclick=()=>setAdminPage("users");$("admin-back").onclick=()=>setAdminPage("overview");$("admin-billing-open").onclick=()=>setAdminPage("billing");$("admin-billing-back").onclick=()=>setAdminPage("overview");
 document.querySelectorAll("[data-user-filter]").forEach(b=>b.onclick=()=>{directoryFilter=b.dataset.userFilter;directoryPage=1;document.querySelectorAll("[data-user-filter]").forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));renderUserDirectory()});
 $("directory-search").addEventListener("input",()=>{directoryQuery=$("directory-search").value.trim().toLowerCase();directoryPage=1;renderUserDirectory()});
 $("directory-prev").onclick=()=>{directoryPage=Math.max(1,directoryPage-1);renderUserDirectory()};
 $("directory-next").onclick=()=>{directoryPage++;renderUserDirectory()};
 $("directory-export").onclick=exportUsers;
-function setAdminPage(page){sh("admin-overview",page==="overview");sh("admin-users",page==="users");$("crumb").textContent=page==="users"?"Admin · Users":"Admin";if(page==="users")loadAdminUsers()}
+function setAdminPage(page){sh("admin-overview",page==="overview");sh("admin-users",page==="users");sh("admin-billing",page==="billing");$("crumb").textContent=page==="users"?"Admin · Users":page==="billing"?"Admin · Billing":"Admin";if(page==="users")loadAdminUsers();if(page==="billing")loadAdminBilling()}
 $("xs").onclick=async()=>{const t=$("xt").value.trim(),b=$("xb").value.trim(),m=$("xmsg");if(!t||!b){m.textContent="Add a title and the paper text first.";return}
  const r=await db.from("exams").insert({title:t,class:+$("xc").value,term:+$("xm").value,kind:$("xk").value,body:b});
  m.textContent=r.error?r.error.message:"Saved.";if(!r.error){$("xt").value="";$("xb").value="";lib()}};
@@ -558,6 +568,54 @@ async function lib(){const L=$("lib");L.replaceChildren(h("h2",null,"Saved paper
  data.forEach(x=>{const r=h("div","item"),d=h("div");d.append(h("b",null,x.title),h("div","mut","Basic "+x.class+" · Term "+x.term+" · "+x.kind+" · "+new Date(x.created_at).toLocaleDateString()));
   const o=h("button","pill","Open"),k=h("button","pill","Delete");o.onclick=()=>{const p=$("paper");p.hidden=false;p.replaceChildren(h("h2",null,x.title),h("div",null,x.body));p.lastChild.style.whiteSpace="pre-wrap";p.scrollIntoView()};
   k.onclick=async()=>{if(confirm("Delete this paper?")){await db.from("exams").delete().eq("id",x.id);lib()}};r.append(d,o,k);L.append(r)})}
+function billingMoney(amount,currency){try{return new Intl.NumberFormat("en-GH",{style:"currency",currency:currency||"GHS",maximumFractionDigits:2}).format(Number(amount||0)/100)}catch(e){return "GH₵ "+(Number(amount||0)/100).toFixed(2)}}
+function billingDate(value){const time=Date.parse(value||"");return Number.isFinite(time)?new Date(time).toLocaleDateString("en-GH",{day:"numeric",month:"short",year:"numeric"}):"—"}
+async function loadBilling(){
+ const summary=$("billing-summary"),plansBox=$("billing-plans"),message=$("billing-message");
+ if(!me){summary.replaceChildren(h("h2",null,"Sign in to view your subscription."));plansBox.replaceChildren();return}
+ summary.replaceChildren(h("h2",null,"Checking your access…"));plansBox.replaceChildren();
+ const now=Date.now(),{data:subs,error:subError}=await db.from("subscriptions").select("id,status,starts_at,ends_at,subscription_plans(name,billing_interval,amount_minor,currency)").eq("user_id",me.id).order("ends_at",{ascending:false});
+ const active=!subError&&Array.isArray(subs)?subs.find(x=>x.status==="active"&&Date.parse(x.starts_at)<=now&&Date.parse(x.ends_at)>now):null;
+ const trialStart=Date.parse(me.free_trial_started_at||""),trialEnd=Date.parse(me.free_trial_expires_at||""),trialActive=Number.isFinite(trialEnd)&&trialEnd>now;
+ let usageText="";if(Number.isFinite(trialStart)){const{data:usage,error:usageError}=await db.from("gens").select("kind,status").eq("user_id",me.id).gte("created_at",new Date(trialStart).toISOString()).lte("created_at",new Date(Number.isFinite(trialEnd)?trialEnd:now).toISOString());if(!usageError&&Array.isArray(usage)){const done=usage.filter(x=>x.status==="completed");usageText="Exam generations: "+done.filter(x=>x.kind==="g").length+" of 10 · Quality checks: "+done.filter(x=>x.kind==="r").length+" of 20"}else usageText="Trial usage details are temporarily unavailable."}
+ summary.replaceChildren(h("h2",null,active?"Subscription active":trialActive?"Your free trial is active":Number.isFinite(trialEnd)?"Your free trial has ended":"Your free trial starts with your first AI use"));
+ if(active){const p=active.subscription_plans||{};summary.append(h("p","mut",(p.name||"Paid plan")+" · Access until "+billingDate(active.ends_at)));if(p.amount_minor)summary.append(h("p","mut",billingMoney(p.amount_minor,p.currency)+" · "+(p.billing_interval||"subscription")))}
+ else if(trialActive){summary.append(h("p","mut","Free access until "+billingDate(me.free_trial_expires_at)));if(usageText)summary.append(h("p","mut",usageText))}
+ else if(Number.isFinite(trialEnd)){summary.append(h("p","mut","Choose a plan to continue using AI features."));if(usageText)summary.append(h("p","mut",usageText))}
+ else summary.append(h("p","mut","Your one-month trial begins when you first use an AI feature."));
+ if(subError){message.textContent="We couldn’t load your subscription status. Please refresh and try again.";message.style.color="#a52828"}else{message.textContent="";message.style.color=""}
+ const{data:plans,error:planError}=await db.from("subscription_plans").select("id,code,name,billing_interval,amount_minor,currency").eq("is_active",true).order("amount_minor");
+ if(planError||!Array.isArray(plans)){plansBox.append(h("p","mut","Plans are temporarily unavailable. Please try again later."));return}
+ const today=new Date().toISOString().slice(0,10),{data:terms}=await db.from("academic_terms").select("id,name,starts_at,ends_at").eq("is_active",true).lte("starts_at",today).gte("ends_at",today).limit(1),term=terms?.[0]||null;
+ plans.forEach(plan=>{const card=h("article","card billing-plan"),title=h("h3",null,plan.name),price=h("div","billing-price",billingMoney(plan.amount_minor,plan.currency)),detail=h("p","mut",plan.billing_interval==="termly"?"One academic term":"One month"),note=h("p","mut billing-plan-note",plan.billing_interval==="termly"&&!term?"Available during an active academic term.":"Secure checkout through Paystack."),button=h("button","go",plan.billing_interval==="termly"&&!term?"Term plan unavailable":"Continue to checkout →");button.type="button";button.disabled=plan.billing_interval==="termly"&&!term;if(!button.disabled)button.onclick=()=>startSubscriptionCheckout(plan,term);card.append(title,price,detail,note,button);plansBox.append(card)})
+}
+async function startSubscriptionCheckout(plan,term){
+ const message=$("billing-message"),buttons=$("billing-plans").querySelectorAll("button");buttons.forEach(b=>b.disabled=true);message.style.color="";message.textContent="Preparing secure checkout…";
+ try{const body={plan_code:plan.code,idempotency_key:crypto.randomUUID()};if(plan.billing_interval==="termly"&&term)body.academic_term_id=term.id;const{data,error}=await db.functions.invoke("initialize-payment",{body});if(error||!data?.authorization_url){let detail=data?.error||error?.message||"Checkout is unavailable. Please try again.";try{detail=(await error?.context?.json())?.error||detail}catch(e){}throw new Error(detail)}message.textContent="Opening Paystack…";window.location.assign(data.authorization_url)}
+ catch(err){console.error("Could not start subscription checkout:",err);message.style.color="#a52828";message.textContent=err?.message||"We couldn’t start checkout. Please try again.";buttons.forEach(b=>b.disabled=false)}
+}
+async function verifySubscriptionReturn(){
+ const params=new URLSearchParams(location.search);if(params.get("payment")!=="return")return;
+ go("billing");const ref=params.get("reference")||params.get("trxref"),message=$("billing-message");message.style.color="";message.textContent="Checking your payment with Paystack…";
+ if(!ref){message.style.color="#a52828";message.textContent="We couldn’t find the payment reference. Check your payment status or try checkout again.";return}
+ try{const{data,error}=await db.functions.invoke("verify-payment",{body:{reference:ref}});if(error)throw error;if(data?.status==="success"){message.textContent="Payment verified. Your subscription is active.";await loadBilling()}else{message.textContent=data?.message||"Payment is not confirmed yet. Your access will update after verification.";await loadBilling()}}
+ catch(err){console.error("Could not verify payment return:",err);message.style.color="#a52828";message.textContent="We couldn’t confirm the payment yet. Please refresh this page to retry verification."}
+}
+function adminBillingEmpty(target,message){target.replaceChildren(h("p","mut",message))}
+function renderAdminBillingList(target,rows,kind,people){
+ target.replaceChildren();if(!rows.length){adminBillingEmpty(target,kind==="payments"?"No payment records yet.":"No subscriptions yet.");return}
+ rows.forEach(row=>{const item=h("div","billing-admin-row"),primary=h("strong",null,people.get(row.user_id)||"Teacher"),detail=h("span","billing-detail"),status=h("span","billing-status",row.status||"unknown");if(kind==="payments"){detail.append(h("span",null,billingMoney(row.amount_minor,row.currency)+" · "+(row.provider_reference||"No reference")),h("small",null,billingDate(row.created_at)+" · "+(row.provider||"provider")))}else{const p=row.subscription_plans||{};detail.append(h("span",null,(p.name||"Plan")+" · "+billingDate(row.starts_at)+" to "+billingDate(row.ends_at)),h("small",null,billingMoney(p.amount_minor,p.currency)+" · "+billingDate(row.created_at)))}if(row.status!=="active"&&row.status!=="succeeded")status.classList.add("is-error");item.append(primary,detail,status);target.append(item)})
+}
+async function loadAdminBilling(){
+ const message=$("admin-billing-message"),paymentsBox=$("admin-payment-rows"),subsBox=$("admin-subscription-rows");if(!me||me.role!=="admin"){message.textContent="Admin access is required.";return}
+ message.textContent="Loading billing records…";paymentsBox.replaceChildren();subsBox.replaceChildren();
+ try{const [pr,sr]=await Promise.all([db.from("payments").select("id,user_id,provider,provider_reference,amount_minor,currency,status,created_at,plan_id").order("created_at",{ascending:false}).limit(50),db.from("subscriptions").select("id,user_id,status,starts_at,ends_at,created_at,plan_id,subscription_plans(name,billing_interval,amount_minor,currency)").order("created_at",{ascending:false}).limit(50)]);
+ if(pr.error||sr.error)throw pr.error||sr.error;
+ const ids=[...new Set([...pr.data.map(x=>x.user_id),...sr.data.map(x=>x.user_id)])],people=new Map();
+ if(ids.length){const{data:profiles,error}=await db.from("profiles").select("id,email,first_name,last_name,name,institution").in("id",ids);if(error)throw error;(profiles||[]).forEach(p=>people.set(p.id,[p.first_name,p.last_name].filter(Boolean).join(" ")||p.name||p.email||p.institution||"Teacher"))}
+ renderAdminBillingList(subsBox,sr.data||[],"subscriptions",people);renderAdminBillingList(paymentsBox,pr.data||[],"payments",people);message.textContent="Showing the latest 50 records in each list."
+ }catch(err){console.error("Could not load admin billing records:",err);message.textContent="Billing records could not be loaded. Please try again.";adminBillingEmpty(paymentsBox,"Could not load payments.");adminBillingEmpty(subsBox,"Could not load subscriptions.")}
+}
 async function adm(){const A=$("adm");A.replaceChildren();let s,error;try{({data:s,error}=await db.rpc("admin_stats"))}catch(err){console.error("Could not load admin statistics:",err);A.append(h("p","mut","Could not load admin statistics. Please try again."));return}if(error||!s){if(error)console.error("Could not load admin statistics:",error);A.append(h("p","mut","Could not load admin statistics. Please try again."));return}
  const g=h("div","kp");[["Teachers",s.teachers,"users"],["Active, last 30 days",s.active,"activity"],["Saved exams",s.exams,"file-text"]].forEach(([k,v,i])=>{const c=h("div","card"),l=h("div");l.append(h("div","mut",k),h("div","v",String(v)));const ic=h("span","ic"),e=document.createElement("i");e.dataset.lucide=i;ic.append(e);c.append(l,ic);g.append(c)});A.append(g);window.lucide&&lucide.createIcons()}
 async function loadAdminUsers(){const message=$("directory-message");directoryUsers=[];directoryTutorLabels=new Map();directoryPage=1;$("directory-count").textContent="0";message.textContent="Loading users…";message.hidden=false;$("directory-rows").replaceChildren();$("directory-empty").hidden=true;
